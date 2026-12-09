@@ -1,9 +1,9 @@
 using API.Extensions;
-using Core.Contracts.InfrastructureContracts;
-using Core.DTOs;
+using Application.Contracts.InfrastructureContracts;
+using Application.DTOs;
+using Application.DTOs.ValidationDto;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.ModelBinding;
-using TestApi.DTOs.ValidationDto;
 namespace Core.Controllers;
 
 [ApiController]

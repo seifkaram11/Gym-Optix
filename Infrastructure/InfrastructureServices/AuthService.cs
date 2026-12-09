@@ -1,17 +1,14 @@
-﻿using Core.Configuration;
-using Core.Contracts.InfrastructureContracts;
-using Core.DTOs;
+﻿using Application.Contracts.InfrastructureContracts;
+using Application.Configurations;
+using Application.DTOs;
+using Application.DTOs.ValidationDto;
 using Infrastructure.Data;
 using Microsoft.AspNetCore.Identity;
-using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
-using System;
-using System.Collections.Generic;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
-using TestApi.DTOs.ValidationDto;
 
 namespace Infrastructure.InfrastructureServices
 {

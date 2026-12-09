@@ -1,6 +1,6 @@
-using Core;
-using Core.Configuration;
-using FluentValidation.AspNetCore;
+using Application;
+using Application.Configurations;
+using FluentValidation;
 using Infrastructure;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Mvc;
@@ -39,12 +39,10 @@ builder.Services.AddOpenApi();
  
 builder.Services.Configure<JwtOptions>(builder.Configuration.GetSection("Auth"));
 
-builder.Services.AddCore();
+builder.Services.AddApplication();
 builder.Services.AddInfrastructure();
 
 builder.Services.AddScoped<JwtOptions>();
-
-builder.Services.AddFluentValidationAutoValidation();
 
 builder.Services.AddEndpointsApiExplorer();
 

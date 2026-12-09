@@ -1,9 +1,7 @@
-using Core.Contracts.InfrastructureContracts;
+using Application.Contracts.InfrastructureContracts;
 using Infrastructure.Data;
 using Infrastructure.InfrastructureServices;
 using Microsoft.AspNetCore.Identity;
-using Microsoft.EntityFrameworkCore;
-using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace Infrastructure;

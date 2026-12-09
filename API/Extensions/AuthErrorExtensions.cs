@@ -1,6 +1,6 @@
-﻿using Microsoft.AspNetCore.Identity;
+﻿using Application.DTOs.ValidationDto;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc.ModelBinding;
-using TestApi.DTOs.ValidationDto;
 
 namespace API.Extensions
 {
