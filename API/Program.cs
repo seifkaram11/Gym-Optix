@@ -1,6 +1,6 @@
 using Application;
 using Application.Configurations;
-using FluentValidation;
+using Scalar.AspNetCore;
 using Infrastructure;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Mvc;
@@ -30,13 +30,13 @@ builder.Services.AddProblemDetails(op => op.CustomizeProblemDetails = context =>
     //endpoint that failed
     context.ProblemDetails.Instance = $"{context.HttpContext.Request.Method} {context.HttpContext.Request.Path}";
     //requestId for tracing request in log file
-    context.ProblemDetails.Extensions["requestId"] = context.HttpContext.TraceIdentifier; 
+    context.ProblemDetails.Extensions["requestId"] = context.HttpContext.TraceIdentifier;
 });
 
 builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
 
 builder.Services.AddOpenApi();
- 
+
 builder.Services.Configure<JwtOptions>(builder.Configuration.GetSection("Auth"));
 
 builder.Services.AddApplication();
@@ -94,11 +94,11 @@ builder.Services.AddAuthentication(options =>
     {
         ValidateLifetime = true,
         ValidateIssuer = true,
-        ValidIssuer = jwtOptions.Issuer,
+        ValidIssuer = jwtOptions!.Issuer,
         ValidateAudience = true,
         ValidAudience = jwtOptions.Audience,
         ValidateIssuerSigningKey = true,
-        IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtOptions.SecurityKey))
+        IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtOptions.Token))
     };
 
     // when Challenge, return ProblemDetails response
@@ -125,6 +125,7 @@ builder.Services.AddAuthentication(options =>
 });
 builder.Services.AddAuthorization();
 
+builder.Services.AddOpenApi();
 var app = builder.Build();
 
 app.UseExceptionHandler();
@@ -136,6 +137,7 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
     app.UseSwagger();
     app.UseSwaggerUI();
+    app.MapScalarApiReference();
 }
 
 

@@ -2,8 +2,6 @@
 /home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/bin/Debug/net10.0/Infrastructure.runtimeconfig.json
 /home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/bin/Debug/net10.0/Infrastructure.dll
 /home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/bin/Debug/net10.0/Infrastructure.pdb
-/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/bin/Debug/net10.0/Core.dll
-/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/bin/Debug/net10.0/Core.pdb
 /home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/obj/Debug/net10.0/Infrastructure.csproj.AssemblyReference.cache
 /home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/obj/Debug/net10.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
 /home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/obj/Debug/net10.0/Infrastructure.AssemblyInfoInputs.cache
@@ -54,3 +52,8 @@ C:/Users/Omar/source/repos/Gym-Optix/Infrastructure/obj/Debug/net10.0/ref/Infras
 /home/omar/Desktop/Gym-Optix/Infrastructure/obj/Debug/net10.0/Infrastr.15EFFBFE.Up2Date
 /home/omar/Desktop/Gym-Optix/Infrastructure/obj/Debug/net10.0/Infrastructure.genruntimeconfig.cache
 /home/omar/Desktop/Gym-Optix/Infrastructure/obj/Debug/net10.0/ref/Infrastructure.dll
+/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/bin/Debug/net10.0/Application.dll
+/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/bin/Debug/net10.0/Domain.dll
+/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/bin/Debug/net10.0/Domain.pdb
+/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/bin/Debug/net10.0/Application.pdb
+/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/obj/Debug/net10.0/Infrastructure.sourcelink.json

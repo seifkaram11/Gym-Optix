@@ -7,7 +7,7 @@ using Microsoft.AspNetCore.Mvc.ModelBinding;
 namespace Core.Controllers;
 
 [ApiController]
-[Route("api/[controller]")]
+[Route("api/V1/Account")]
 public class AccountController(IAuthService authService):ControllerBase
 {
     [HttpPost("Register")] // POST api/account/Register
@@ -18,7 +18,7 @@ public class AccountController(IAuthService authService):ControllerBase
         if (!result.Succeeded)
             return ValidationProblem(result.Errors!.ToModelState());
 
-        return Created(); 
+        return Created();
     }
 
 
@@ -35,5 +35,17 @@ public class AccountController(IAuthService authService):ControllerBase
         }
 
         return Ok(result);
+    }
+
+    [HttpPost("RefreshTokensAsync")]
+    public async Task<ActionResult> RefreshTokensAsync(RefreshTokenRequestDto request)
+    {
+        if(request is null)return BadRequest("Invalid request");
+
+        var res=await authService.RefreshTokensAsync(request);
+
+        if (res is null)return ValidationProblem();
+
+        return Ok(res);
     }
 }

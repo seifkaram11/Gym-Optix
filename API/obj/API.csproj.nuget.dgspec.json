@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/omar/Desktop/Gym-Optix/API/API.csproj": {}
+    "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/API/API.csproj": {}
   },
   "projects": {
-    "/home/omar/Desktop/Gym-Optix/API/API.csproj": {
+    "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/API/API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/omar/Desktop/Gym-Optix/API/API.csproj",
+        "projectUniqueName": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/API/API.csproj",
         "projectName": "API",
-        "projectPath": "/home/omar/Desktop/Gym-Optix/API/API.csproj",
-        "packagesPath": "/home/omar/.nuget/packages/",
-        "outputPath": "/home/omar/Desktop/Gym-Optix/API/obj/",
+        "projectPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/API/API.csproj",
+        "packagesPath": "/home/seifel-dinkaram/.nuget/packages/",
+        "outputPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/API/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/omar/.nuget/NuGet/NuGet.Config"
+          "/home/seifel-dinkaram/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -27,11 +27,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/omar/Desktop/Gym-Optix/Application/Application.csproj": {
-                "projectPath": "/home/omar/Desktop/Gym-Optix/Application/Application.csproj"
+              "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Application/Application.csproj": {
+                "projectPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Application/Application.csproj"
               },
-              "/home/omar/Desktop/Gym-Optix/Infrastructure/Infrastructure.csproj": {
-                "projectPath": "/home/omar/Desktop/Gym-Optix/Infrastructure/Infrastructure.csproj"
+              "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/Infrastructure.csproj": {
+                "projectPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/Infrastructure.csproj"
               }
             }
           }
@@ -46,7 +46,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -65,11 +65,27 @@
               "target": "Package",
               "version": "[10.0.14, )"
             },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[10.0.16, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[10.0.14, )"
+            },
+            "Microsoft.Bcl.Cryptography": {
+              "target": "Package",
+              "version": "[11.0.0-rc.3.26522.148, )"
+            },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
               "version": "[10.0.14, )"
+            },
+            "Scalar.AspNetCore": {
+              "target": "Package",
+              "version": "[3.5.0, )"
             },
             "System.Security.Cryptography.Pkcs": {
               "target": "Package",
@@ -87,20 +103,6 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[10.0.15, 10.0.15]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Host.linux-x64",
-              "version": "[10.0.15, 10.0.15]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[10.0.15, 10.0.15]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -109,7 +111,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/omar/.local/share/dotnetup/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/home/seifel-dinkaram/.local/share/dotnetup/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
@@ -527,17 +529,17 @@
         }
       }
     },
-    "/home/omar/Desktop/Gym-Optix/Application/Application.csproj": {
+    "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Application/Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/omar/Desktop/Gym-Optix/Application/Application.csproj",
+        "projectUniqueName": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Application/Application.csproj",
         "projectName": "Application",
-        "projectPath": "/home/omar/Desktop/Gym-Optix/Application/Application.csproj",
-        "packagesPath": "/home/omar/.nuget/packages/",
-        "outputPath": "/home/omar/Desktop/Gym-Optix/Application/obj/",
+        "projectPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Application/Application.csproj",
+        "packagesPath": "/home/seifel-dinkaram/.nuget/packages/",
+        "outputPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Application/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/omar/.nuget/NuGet/NuGet.Config"
+          "/home/seifel-dinkaram/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -550,8 +552,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/omar/Desktop/Gym-Optix/Domain/Domain.csproj": {
-                "projectPath": "/home/omar/Desktop/Gym-Optix/Domain/Domain.csproj"
+              "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Domain/Domain.csproj": {
+                "projectPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Domain/Domain.csproj"
               }
             }
           }
@@ -566,7 +568,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -593,22 +595,12 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[10.0.15, 10.0.15]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[10.0.15, 10.0.15]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/omar/.local/share/dotnetup/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/home/seifel-dinkaram/.local/share/dotnetup/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -886,17 +878,17 @@
         }
       }
     },
-    "/home/omar/Desktop/Gym-Optix/Domain/Domain.csproj": {
+    "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Domain/Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/omar/Desktop/Gym-Optix/Domain/Domain.csproj",
+        "projectUniqueName": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Domain/Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "/home/omar/Desktop/Gym-Optix/Domain/Domain.csproj",
-        "packagesPath": "/home/omar/.nuget/packages/",
-        "outputPath": "/home/omar/Desktop/Gym-Optix/Domain/obj/",
+        "projectPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Domain/Domain.csproj",
+        "packagesPath": "/home/seifel-dinkaram/.nuget/packages/",
+        "outputPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Domain/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/omar/.nuget/NuGet/NuGet.Config"
+          "/home/seifel-dinkaram/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -921,7 +913,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -938,22 +930,12 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[10.0.15, 10.0.15]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[10.0.15, 10.0.15]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/omar/.local/share/dotnetup/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/home/seifel-dinkaram/.local/share/dotnetup/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -1231,17 +1213,17 @@
         }
       }
     },
-    "/home/omar/Desktop/Gym-Optix/Infrastructure/Infrastructure.csproj": {
+    "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/omar/Desktop/Gym-Optix/Infrastructure/Infrastructure.csproj",
+        "projectUniqueName": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/Infrastructure.csproj",
         "projectName": "Infrastructure",
-        "projectPath": "/home/omar/Desktop/Gym-Optix/Infrastructure/Infrastructure.csproj",
-        "packagesPath": "/home/omar/.nuget/packages/",
-        "outputPath": "/home/omar/Desktop/Gym-Optix/Infrastructure/obj/",
+        "projectPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/Infrastructure.csproj",
+        "packagesPath": "/home/seifel-dinkaram/.nuget/packages/",
+        "outputPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Infrastructure/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/omar/.nuget/NuGet/NuGet.Config"
+          "/home/seifel-dinkaram/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -1254,11 +1236,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/omar/Desktop/Gym-Optix/Application/Application.csproj": {
-                "projectPath": "/home/omar/Desktop/Gym-Optix/Application/Application.csproj"
+              "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Application/Application.csproj": {
+                "projectPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Application/Application.csproj"
               },
-              "/home/omar/Desktop/Gym-Optix/Domain/Domain.csproj": {
-                "projectPath": "/home/omar/Desktop/Gym-Optix/Domain/Domain.csproj"
+              "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Domain/Domain.csproj": {
+                "projectPath": "/home/seifel-dinkaram/Backend/Projects/Layerd Monolith/Gym-Optix/Domain/Domain.csproj"
               }
             }
           }
@@ -1273,7 +1255,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -1282,7 +1264,7 @@
           "dependencies": {
             "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
               "target": "Package",
-              "version": "[10.0.14, )"
+              "version": "[10.0.16, )"
             },
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
@@ -1318,22 +1300,12 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[10.0.15, 10.0.15]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[10.0.15, 10.0.15]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/omar/.local/share/dotnetup/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/home/seifel-dinkaram/.local/share/dotnetup/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

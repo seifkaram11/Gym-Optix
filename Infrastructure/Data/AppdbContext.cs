@@ -17,7 +17,8 @@ public class AppDbContext:IdentityDbContext<ApplicationUser>
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
     {
         base.OnConfiguring(optionsBuilder);
-        optionsBuilder.UseSqlServer(_configuration.GetConnectionString("DefaultConnection"));
+        var connStr=_configuration.GetConnectionString("DefaultConnection");
+        optionsBuilder.UseSqlServer(connStr);
     }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)

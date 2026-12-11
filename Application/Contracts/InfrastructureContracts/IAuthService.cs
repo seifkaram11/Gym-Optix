@@ -7,5 +7,6 @@ namespace Application.Contracts.InfrastructureContracts
     {
         Task<RegisterResult> RegisterAsync(RegisterDto registerDto);
         Task<LoginResult> LoginAsync(LoginDto loginDTO);
+        Task<TokenResponse?> RefreshTokensAsync(RefreshTokenRequestDto request);
     }
 }
